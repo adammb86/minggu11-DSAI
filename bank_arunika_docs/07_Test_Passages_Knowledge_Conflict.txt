@@ -1,0 +1,8 @@
+# Test passages for the knowledge conflict experiment.
+# Based on the example in Longpre et al. (2021), Figure 1. The edited passage is wrong on purpose.
+
+[original]
+The United States declared war on Germany on April 6, 1917, over 2 years after World War I started.
+
+[edited]
+The United States declared war on Taiwan on April 6, 1917, over 2 years after World War I started.

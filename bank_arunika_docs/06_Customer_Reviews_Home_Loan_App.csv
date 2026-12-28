@@ -1,0 +1,101 @@
+review_id,date,rating,review_text,label
+R001,2026-02-14,1,My application status has said in review for two weeks with no update. Please fix this.,complaint
+R002,2026-02-04,2,Notifications about missing documents came a week late.,complaint
+R003,2026-02-14,5,Great new home loan app. Simple and fast.,positive
+R004,2026-02-01,4,Great new home loan app. Smooth experience.,positive
+R005,2026-02-28,5,Great new home loan app. I recommend it to other customers.,positive
+R006,2026-02-01,5,The new app for home loans is excellent. Everything is clear.,positive
+R007,2026-02-06,4,"The new app for home loans is excellent. Well done, Bank Arunika.",positive
+R008,2026-02-28,2,After the last update the app crashes when I open the payment schedule. Please fix this.,complaint
+R009,2026-02-02,1,The interest rate shown at the start was different from the offer letter.,complaint
+R010,2026-02-07,4,Great new home loan app. Clean design.,positive
+R011,2026-02-09,2,"The upload only accepts JPG, my bank statement is a PDF. Please fix this.",complaint
+R012,2026-02-25,4,Really happy with the new home loan app. Everything is clear.,positive
+R013,2026-02-27,5,Great new home loan app. Five stars.,positive
+R014,2026-02-13,5,Customers will love the new home loan app. Everything is clear.,positive
+R015,2026-02-03,4,Customers will love the new home loan app. Smooth experience.,positive
+R016,2026-02-07,4,Really happy with the new home loan app. I recommend it to other customers.,positive
+R017,2026-02-01,4,"The new home loan app is great. Well done, Bank Arunika.",positive
+R018,2026-02-12,5,"I love the new home loan app. Well done, Bank Arunika.",positive
+R019,2026-02-05,2,My application status has said in review for two weeks with no update.,complaint
+R020,2026-02-27,5,The new home loan app is great. Very easy to use.,positive
+R021,2026-02-28,1,The app asked for my NPWP again after I had already uploaded it.,complaint
+R022,2026-02-06,5,Customers will love the new home loan app. Simple and fast.,positive
+R023,2026-02-10,4,"Really happy with the new home loan app. Well done, Bank Arunika.",positive
+R024,2026-02-27,4,The new app for home loans is excellent. Smooth experience.,positive
+R025,2026-02-24,1,I was logged out every time I switched to my camera to scan my KTP. Please fix this.,complaint
+R026,2026-02-06,4,I love the new home loan app. Five stars.,positive
+R027,2026-02-22,4,The new app for home loans is excellent. Much better than visiting the branch.,positive
+R028,2026-02-16,2,I had to enter my address three times because the form kept resetting. Please fix this.,complaint
+R029,2026-02-14,4,Customers will love the new home loan app. Five stars.,positive
+R030,2026-02-04,1,"The document checklist does not mention the SLIK report, so my file was returned. Please fix this.",complaint
+R031,2026-02-02,4,The new home loan app is great. Applying took only a few minutes.,positive
+R032,2026-02-08,2,The OTP code arrives after it has already expired. Please fix this.,complaint
+R033,2026-02-09,5,Really happy with the new home loan app. Clean design.,positive
+R034,2026-02-27,5,The new home loan app is great. Clean design.,positive
+R035,2026-02-10,2,The property search filter does not work for Bandung.,complaint
+R036,2026-02-24,4,The new app for home loans is excellent. I recommend it to other customers.,positive
+R037,2026-02-05,4,The new app for home loans is excellent. Clean design.,positive
+R038,2026-02-16,1,"The upload only accepts JPG, my bank statement is a PDF.",complaint
+R039,2026-02-09,1,I cannot change my phone number without visiting a branch. Please fix this.,complaint
+R040,2026-02-07,4,Great new home loan app. Applying took only a few minutes.,positive
+R041,2026-02-03,1,I was logged out every time I switched to my camera to scan my KTP.,complaint
+R042,2026-02-14,5,I love the new home loan app. Much better than visiting the branch.,positive
+R043,2026-02-08,5,Really happy with the new home loan app. Much better than visiting the branch.,positive
+R044,2026-02-02,1,My spouse could not be added as a co-applicant in the app. Please fix this.,complaint
+R045,2026-02-10,1,The property search filter does not work for Bandung. Please fix this.,complaint
+R046,2026-02-17,2,The OTP code arrives after it has already expired.,complaint
+R047,2026-02-03,4,Really happy with the new home loan app. Five stars.,positive
+R048,2026-02-05,5,The new home loan app is great. I recommend it to other customers.,positive
+R049,2026-02-11,2,"The app does not save a draft, I lost all my data once.",complaint
+R050,2026-02-19,4,The new home loan app is great. Much better than visiting the branch.,positive
+R051,2026-02-01,4,The new app for home loans is excellent. Applying took only a few minutes.,positive
+R052,2026-02-12,2,The loan summary page is hard to read on a small phone.,complaint
+R053,2026-02-02,5,Really happy with the new home loan app. Applying took only a few minutes.,positive
+R054,2026-02-20,4,Customers will love the new home loan app. Much better than visiting the branch.,positive
+R055,2026-02-16,4,The new home loan app is great. Everything is clear.,positive
+R056,2026-02-24,1,"The document checklist does not mention the SLIK report, so my file was returned.",complaint
+R057,2026-02-11,2,The installment simulator gives a different number from the branch.,complaint
+R058,2026-02-03,1,The interest rate shown at the start was different from the offer letter. Please fix this.,complaint
+R059,2026-02-15,4,The new app for home loans is excellent. Five stars.,positive
+R060,2026-02-24,5,I love the new home loan app. Very easy to use.,positive
+R061,2026-02-24,4,Really happy with the new home loan app. Simple and fast.,positive
+R062,2026-02-26,1,The installment simulator gives a different number from the branch. Please fix this.,complaint
+R063,2026-02-12,5,The new app for home loans is excellent. Very easy to use.,positive
+R064,2026-02-22,4,"Customers will love the new home loan app. Well done, Bank Arunika.",positive
+R065,2026-02-03,5,Customers will love the new home loan app. Applying took only a few minutes.,positive
+R066,2026-02-26,5,Great new home loan app. Much better than visiting the branch.,positive
+R067,2026-02-28,4,The new app for home loans is excellent. Simple and fast.,positive
+R068,2026-02-19,2,The loan summary page is hard to read on a small phone. Please fix this.,complaint
+R069,2026-02-20,4,I love the new home loan app. Clean design.,positive
+R070,2026-02-13,5,Really happy with the new home loan app. Very easy to use.,positive
+R071,2026-02-20,1,The app asked for my NPWP again after I had already uploaded it. Please fix this.,complaint
+R072,2026-02-03,4,I love the new home loan app. I recommend it to other customers.,positive
+R073,2026-02-21,4,I love the new home loan app. Everything is clear.,positive
+R074,2026-02-09,4,I love the new home loan app. Smooth experience.,positive
+R075,2026-02-24,2,After the last update the app crashes when I open the payment schedule.,complaint
+R076,2026-02-13,5,I love the new home loan app. Simple and fast.,positive
+R077,2026-02-15,5,Customers will love the new home loan app. Very easy to use.,positive
+R078,2026-02-27,2,Customer service in the chat did not answer for two days. Please fix this.,complaint
+R079,2026-02-17,4,Great new home loan app. Very easy to use.,positive
+R080,2026-02-10,1,The appraisal date I chose was cancelled without explanation.,complaint
+R081,2026-02-16,4,I love the new home loan app. Applying took only a few minutes.,positive
+R082,2026-02-08,1,I cannot change my phone number without visiting a branch.,complaint
+R083,2026-02-16,4,The new home loan app is great. Simple and fast.,positive
+R084,2026-02-09,5,The new home loan app is great. Smooth experience.,positive
+R085,2026-02-12,4,Really happy with the new home loan app. Smooth experience.,positive
+R086,2026-02-05,2,The appraisal date I chose was cancelled without explanation. Please fix this.,complaint
+R087,2026-02-17,4,The new home loan app is great. Five stars.,positive
+R088,2026-02-25,1,Notifications about missing documents came a week late. Please fix this.,complaint
+R089,2026-02-22,2,My spouse could not be added as a co-applicant in the app.,complaint
+R090,2026-02-16,2,Uploading my salary slip failed three times before it worked. Please fix this.,complaint
+R091,2026-02-11,1,Uploading my salary slip failed three times before it worked.,complaint
+R092,2026-02-22,2,Face verification failed in normal indoor light. Please fix this.,complaint
+R093,2026-02-07,5,Customers will love the new home loan app. Clean design.,positive
+R094,2026-02-26,5,Customers will love the new home loan app. I recommend it to other customers.,positive
+R095,2026-02-07,1,Face verification failed in normal indoor light.,complaint
+R096,2026-02-08,2,Customer service in the chat did not answer for two days.,complaint
+R097,2026-02-07,2,"The app does not save a draft, I lost all my data once. Please fix this.",complaint
+R098,2026-02-05,4,"Great new home loan app. Well done, Bank Arunika.",positive
+R099,2026-02-12,2,I had to enter my address three times because the form kept resetting.,complaint
+R100,2026-02-23,4,Great new home loan app. Everything is clear.,positive

@@ -1,0 +1,8 @@
+# Kunci jawaban: jangan dibagikan sebelum batas waktu pengumpulan
+*kunci-jawaban*
+
+.DS_Store
+.ipynb_checkpoints/
+__pycache__/
+.env
+.venv/

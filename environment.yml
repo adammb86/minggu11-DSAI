@@ -1,0 +1,34 @@
+# Environment conda untuk semua notebook DSI Minggu 11:
+#   intro-ollama-prompting.ipynb, demo-week-11.ipynb, self-reflection.ipynb
+#
+# Buat env baru:           conda env create -f environment.yml
+# Lengkapi env yang ada:   conda env update -n python312 -f environment.yml
+#
+# Detail langkah: lihat SETUP-CONDA.md
+name: python312
+channels:
+  - conda-forge
+dependencies:
+  - python=3.12
+  - pip
+  # Jupyter
+  - jupyterlab>=4.0
+  - ipykernel>=6.29
+  - ipywidgets>=8.1          # progress bar unduhan model Hugging Face di notebook
+  # Dipakai langsung oleh notebook
+  - requests>=2.31           # komunikasi dengan server Ollama
+  - pypdf>=4.0               # membaca PDF Bank Arunika
+  - pip:
+      # Library resmi Ollama (intro-ollama-prompting.ipynb)
+      - ollama>=0.5
+      # PyTorch lewat pip: wheel resmi tersedia untuk macOS (Apple Silicon), Windows, dan Linux
+      - torch>=2.2
+      # Embedder all-MiniLM-L6-v2 (retrieval)
+      - sentence-transformers>=3.0
+      # Fallback LLM Qwen2.5-1.5B-Instruct (Opsi B) dan bagian G di demo-week-11.ipynb
+      - transformers>=4.43
+      # Data, model sederhana, dan grafik di demo-week-11.ipynb
+      - scikit-learn>=1.4
+      - pandas>=2.0
+      - matplotlib>=3.8
+      - networkx>=3.0
