@@ -1,6 +1,7 @@
 <!-- Slide number: 1 -->
 
-![/home/claude/build/assets/hero.png](GoogleShape36p1.jpg)
+<img src="images/GoogleShape36p1.png" alt="Illustration of a neural network" width="509">
+
 Deep Learning
 Week 11 - AI-Augmented Decision Making
 
@@ -16,18 +17,21 @@ Every day we make decisions with AI. But who actually decides?
 A decision is more than a calculation.
 Judgment
 
-![preencoded.png](GoogleShape58p3.jpg)
+<img src="images/GoogleShape58p3.png" alt="Scales icon" width="40">
+
 Decision ≠
 Computation
 Weighing options when there is no single right answer.
 Values and preferences
 
-![preencoded.png](GoogleShape61p3.jpg)
+<img src="images/GoogleShape61p3.png" alt="Heart icon" width="40">
+
 What matters to the people affected by the decision.
 Not every decision can be optimized. A model can calculate the options, but someone still has to choose.
 Context and uncertainty
 
-![preencoded.png](GoogleShape64p3.jpg)
+<img src="images/GoogleShape64p3.png" alt="Question mark icon" width="40">
+
 Information is incomplete, and conditions change.
 SO WHY USE COMPUTERS AT ALL?
 The goal is not better algorithms, but better decisions.
@@ -45,26 +49,32 @@ LIMITS
 Rule-based
 Static
 
-![preencoded.png](GoogleShape81p4.jpg)
+<img src="images/GoogleShape81p4.png" alt="Checklist icon" width="38">
 
-![preencoded.png](GoogleShape91p4.jpg)
+<img src="images/GoogleShape91p4.png" alt="Clock icon" width="38">
+
 The rules do not change by themselves.
 Model-driven
 
-![preencoded.png](GoogleShape83p4.jpg)
+<img src="images/GoogleShape83p4.png" alt="Calculator icon" width="38">
+
 Not adaptive
 
-![preencoded.png](GoogleShape94p4.jpg)
+<img src="images/GoogleShape94p4.png" alt="Refresh icon" width="38">
+
 What-if analysis
 
-![preencoded.png](GoogleShape85p4.jpg)
+<img src="images/GoogleShape85p4.png" alt="Branching arrows icon" width="38">
+
 It does not learn from new data.
 Depends on explicit assumptions
 
-![preencoded.png](GoogleShape97p4.jpg)
+<img src="images/GoogleShape97p4.png" alt="Document icon" width="38">
+
 Human is the full decision maker
 
-![preencoded.png](GoogleShape87p4.jpg)
+<img src="images/GoogleShape87p4.png" alt="Person icon" width="38">
+
 If an assumption is wrong, so is the output.
 Key point: people wrote the rules, so people can read and question them.
 ‹#›
@@ -79,20 +89,23 @@ Era 3 · AI-Augmented
 KEY CHANGE
 NEW PROBLEM
 
-![preencoded.png](GoogleShape113p5.jpg)
+<img src="images/GoogleShape113p5.png" alt="Brain icon" width="38">
+
 Black box
 Machine learning
 
-![preencoded.png](GoogleShape119p5.jpg)
+<img src="images/GoogleShape119p5.png" alt="Crossed-out eye icon" width="38">
+
 Hard to see why it gives an answer.
 Models learn patterns from data to make predictions.
 
 Humans start to lose control
 Expert systems
 
-![preencoded.png](GoogleShape122p5.jpg)
+<img src="images/GoogleShape122p5.png" alt="Hand icon" width="38">
 
-![preencoded.png](GoogleShape115p5.jpg)
+<img src="images/GoogleShape115p5.png" alt="Book icon" width="38">
+
 Not on paper, but in practice.
 Intelligent DSS use patterns in data or knowledge from experts to support decisions.
 Losing control means: the human still clicks the button, but no longer understands enough to correct the system.
@@ -111,17 +124,19 @@ FOCUS
 Advisor
 Human-AI collaboration
 
-![preencoded.png](GoogleShape142p6.jpg)
+<img src="images/GoogleShape142p6.png" alt="Speech bubble icon" width="38">
 
-![preencoded.png](GoogleShape150p6.jpg)
+<img src="images/GoogleShape150p6.png" alt="People icon" width="38">
+
 Gives recommendations with reasons.
 Each side does what it does best.
 Cognitive partner
 Shared decision authority
 
-![preencoded.png](GoogleShape145p6.jpg)
+<img src="images/GoogleShape145p6.png" alt="Handshake icon" width="38">
 
-![preencoded.png](GoogleShape153p6.jpg)
+<img src="images/GoogleShape153p6.png" alt="Scales icon" width="38">
+
 Helps people think, not only compute.
 The human keeps the final say.
 Augmentation ≠ Automation
@@ -154,9 +169,10 @@ Same officer, same button. What changes is how much the officer understands, and
 # Augmentation vs Automation
 One question tells them apart: who makes the final decision?
 
-![preencoded.png](GoogleShape193p8.jpg)
+<img src="images/GoogleShape193p8.png" alt="Chip icon" width="53">
 
-![preencoded.png](GoogleShape198p8.jpg)
+<img src="images/GoogleShape198p8.png" alt="Handshake icon" width="53">
+
 AUTOMATION
 AUGMENTATION
 AI decides.
@@ -173,15 +189,16 @@ Rule of thumb: if the AI makes the final call, it is automation. If a human make
 # Human-in-the-Loop
 The human sits inside the loop, between the AI's recommendation and the final action.
 
-![preencoded.png](GoogleShape213p10.jpg)
+<img src="images/GoogleShape213p10.png" alt="Database icon" width="48">
 
-![preencoded.png](GoogleShape216p10.jpg)
+<img src="images/GoogleShape216p10.png" alt="Robot icon" width="48">
 
-![preencoded.png](GoogleShape220p10.jpg)
+<img src="images/GoogleShape220p10.png" alt="Person icon" width="48">
 
-![preencoded.png](GoogleShape223p10.jpg)
+<img src="images/GoogleShape223p10.png" alt="Conversation icon" width="48">
 
-![preencoded.png](GoogleShape226p10.jpg)
+<img src="images/GoogleShape226p10.png" alt="Refresh icon" width="48">
+
 Data
 AI recommendation
 Human judgment
@@ -190,13 +207,16 @@ AI update
 the loop repeats
 THE HUMAN STILL
 
-![preencoded.png](GoogleShape233p10.jpg)
+<img src="images/GoogleShape233p10.png" alt="Eye icon" width="38">
+
 Interprets
 
-![preencoded.png](GoogleShape235p10.jpg)
+<img src="images/GoogleShape235p10.png" alt="Checklist icon" width="38">
+
 Evaluates
 
-![preencoded.png](GoogleShape237p10.jpg)
+<img src="images/GoogleShape237p10.png" alt="Verified badge icon" width="38">
+
 Makes the final decision
 Why the loop matters: the officer's corrections flow back, so the system can improve instead of repeating the same mistake.
 ‹#›
@@ -207,19 +227,22 @@ Working with AI can also make human thinking weaker.
 DESIGN RESPONSE
 Automation bias
 
-![preencoded.png](GoogleShape248p11.jpg)
+<img src="images/GoogleShape248p11.png" alt="Warning icon" width="40">
+
 The AI should explain its answer and prompt reflection, not only give an answer.
 Following the AI because it is the AI.
 
 Over-reliance
 
-![preencoded.png](GoogleShape252p11.jpg)
+<img src="images/GoogleShape252p11.png" alt="Scales icon" width="40">
+
 AI ADVISOR
 Trusting the AI more than it deserves.
 Recommendation: reject, because of 3 late payments. Was there a special reason for these delays?
 Cognitive offloading
 
-![preencoded.png](GoogleShape256p11.jpg)
+<img src="images/GoogleShape256p11.png" alt="Brain icon" width="40">
+
 The question makes the officer stop and check, instead of clicking “agree”.
 Letting the AI do the thinking.
 ‹#›
@@ -231,16 +254,19 @@ Many AI advisors today are large language models (LLMs).
 WHAT AN LLM ADVISOR CAN DO
 LOAN OFFICER
 
-![preencoded.png](GoogleShape280p13.jpg)
+<img src="images/GoogleShape280p13.png" alt="Speech bubble icon" width="36">
+
 Answer in plain language
 Is Mr. Budi's home loan application eligible?
 
-![preencoded.png](GoogleShape283p13.jpg)
+<img src="images/GoogleShape283p13.png" alt="Document icon" width="36">
+
 Read documents
 LLM ADVISOR
 Based on the bank's policy, the monthly installment must stay below 30% of income. Mr. Budi's ratio is 34%, so it is not eligible yet.
 
-![preencoded.png](GoogleShape286p13.jpg)
+<img src="images/GoogleShape286p13.png" alt="Wrench icon" width="36">
+
 Call tools
 Policies, reports, past cases. Calculators, databases, other systems.
 But: where does an LLM's knowledge come from, and is it still up to date?
@@ -280,9 +306,10 @@ Parametric memory
 Non-parametric memory
 RAG
 
-![preencoded.png](GoogleShape336p16.jpg)
+<img src="images/GoogleShape336p16.png" alt="Brain icon" width="40">
 
-![preencoded.png](GoogleShape341p16.jpg)
+<img src="images/GoogleShape341p16.png" alt="Open book icon" width="40">
+
 The LLM itself
 A searchable document index
 +
@@ -306,7 +333,8 @@ Prepare documents in advance. For each question, retrieve relevant passages and 
 1
 Indexing
 
-![/home/claude/build/paper/gao_rag_case.png](GoogleShape375p18.jpg)
+<img src="images/GoogleShape375p18.png" alt="Figure 2 from Gao et al. (2023): a RAG example with indexing, retrieval and generation" width="716">
+
 Split documents into short passages called chunks. Create a vector for each chunk and link it to the original text. If a policy changes, update its index entry.
 2
 Retrieval
@@ -364,7 +392,8 @@ Compare the answer without RAG and with RAG. Check the sources.
 # When to Use RAG?
 RAG, prompt engineering and fine-tuning solve different problems.
 
-![/home/claude/build/paper/gao_quadrant.png](GoogleShape435p19.jpg)
+<img src="images/GoogleShape435p19.png" alt="Figure 4 from Gao et al. (2023): RAG compared with other optimization methods" width="688">
+
 FOR OUR LOAN ADVISOR
 “What is the current rule?”
 Facts that change → RAG
@@ -384,15 +413,16 @@ We gave the model the right book. Why can the answer still be wrong?
 # RAG Can Still Be Wrong
 Five places where a RAG answer can go wrong. We look at each one next.
 
-![preencoded.png](GoogleShape462p21.jpg)
+<img src="images/GoogleShape462p21.png" alt="Speech bubble icon" width="44">
 
-![preencoded.png](GoogleShape465p21.jpg)
+<img src="images/GoogleShape465p21.png" alt="Magnifying glass icon" width="44">
 
-![preencoded.png](GoogleShape468p21.jpg)
+<img src="images/GoogleShape468p21.png" alt="Document icon" width="44">
 
-![preencoded.png](GoogleShape471p21.jpg)
+<img src="images/GoogleShape471p21.png" alt="Robot icon" width="44">
 
-![preencoded.png](GoogleShape474p21.jpg)
+<img src="images/GoogleShape474p21.png" alt="Conversation icon" width="44">
+
 Question
 Retriever
 Retrieved documents
@@ -426,16 +456,17 @@ The retriever can rank a document high for the wrong reasons.
 1
 Failure 1 of 5
 
-![/home/claude/build/paper/fayyaz_example.png](GoogleShape508p22.jpg)
+<img src="images/GoogleShape508p22.png" alt="Figure 2 from Fayyaz et al. (2025): which words of a document drive the retriever's score" width="772">
+
 Figure 2 from Fayyaz et al. (2025): which words of a document drive the retriever's score.
 EXAMPLE
 <10%
 −34 pts
 
-![Google Shape;516;p22](GoogleShape516p22.jpg)
 “Who is the publisher of Assassin's Creed Unity?”
 
-![Google Shape;519;p22](GoogleShape519p22.jpg)
+<img src="images/GoogleShape519p22.png" alt="Higher score: short passage without the publisher. Lower score: passage with the answer in the middle" width="482">
+
 When several biases were combined, the retrievers selected the passage containing the answer in fewer than 10% of test cases.
 
 GPT-4o’s accuracy fell from 64.8% without a document to 30.8% with a document containing a false answer.
@@ -472,13 +503,15 @@ A document can be on-topic and still not contain enough to answer.
 3
 Failure 3 of 5
 
-![/home/claude/build/paper/joren_examples.png](GoogleShape562p24.jpg)
+<img src="images/GoogleShape562p24.png" alt="Figure 1 (left) from Joren et al. (2025): examples of sufficient and insufficient context" width="367">
+
 Relevant ≠ Sufficient
 Large models (Gemini, GPT, Claude) answer well when the context is sufficient, but often answer wrongly instead of abstaining when it is not.
 Smaller open models often hallucinate or abstain, even when the context is sufficient.
 IN OUR EXAMPLE
 
-![Google Shape;570;p24](GoogleShape570p24.jpg)
+<img src="images/GoogleShape570p24.png" alt="Retrieved text compared with the information needed to decide. Best answer: not enough information to decide" width="741">
+
 Figure 1 (left) from Joren et al. (2025).
 ‹#›
 Joren et al. (2025), Sufficient Context: A New Lens on Retrieval Augmented Generation Systems. ICLR 2025.
@@ -490,13 +523,15 @@ The answer is in the prompt, but the LLM does not use it.
 Failure 4 of 5
 Start and end are used well. The middle is often missed.
 
-![/home/claude/build/paper/liu_fig1.png](GoogleShape581p25.jpg)
+<img src="images/GoogleShape581p25.png" alt="Figure 1 from Liu et al. (2024): accuracy by position of the document with the answer" width="453">
+
 Accuracy is highest when the relevant document is first or last: a U-shaped curve.
 It also happens in models built for long contexts.
 With the answer in the middle, GPT-3.5-Turbo did worse than with no documents.
 IN OUR EXAMPLE: 20 POLICY CHUNKS SENT TO THE LLM
 
-![Google Shape;590;p25](GoogleShape590p25.jpg)
+<img src="images/GoogleShape590p25.png" alt="20 policy chunks in a row, with the chunk about the guarantor in the middle" width="620">
+
 Answer: “Bring payslips and ID.” No guarantor.
 
 For RAG: more chunks is not always better. Their order matters too.
@@ -530,9 +565,10 @@ conflict
 Contextual knowledge
 Parametric knowledge
 
-![preencoded.png](GoogleShape621p27.jpg)
+<img src="images/GoogleShape621p27.png" alt="Document icon" width="48">
 
-![preencoded.png](GoogleShape624p27.jpg)
+<img src="images/GoogleShape624p27.png" alt="Brain icon" width="48">
+
 what the retrieved document says
 what the model learned in training
 DIRECTION 1
@@ -580,7 +616,8 @@ Low if the loan rule comes with an HR leave policy.
 Low if the document says 30%, the LLM says 40%.
 Low if asked for the ratio, the LLM explains what a home loan is.
 
-![/home/claude/build/tex/ragas.png](GoogleShape683p29.jpg)
+<img src="images/GoogleShape683p29.png" alt="F = |V| / |S|" width="126">
+
 S = claims an LLM extracts from the answerV = claims the context supports
 Careful: the old rule says 40%, the answer says 40% → faithfulness is high, the answer is wrong.
 ‹#›
@@ -601,11 +638,12 @@ Group answers with the same meaning
 3
 Measure how spread out the groups are
 
-![/home/claude/build/tex/entropy.png](GoogleShape701p30.jpg)
+<img src="images/GoogleShape701p30.png" alt="H = -sum over k of p_k log p_k" width="310">
 
 “Maximum ratio: 40%.” The AI is unsure about this answer. Check the policy before deciding.
 
-![preencoded.png](GoogleShape705p30.jpg)
+<img src="images/GoogleShape705p30.png" alt="Warning icon" width="42">
+
 pₖ = share of answers with meaning k
 Limit: an AI can repeat the same wrong answer every time. No warning does not mean the answer is correct.
 ‹#›
@@ -615,13 +653,14 @@ Farquhar et al. (2024), Detecting Hallucinations in Large Language Models Using 
 # Other RAG Architectures
 Each one answers a weakness of basic RAG. A short introduction, not a deep dive.
 
-![preencoded.png](GoogleShape717hffdb46122193b2d_5_0.jpg)
+<img src="images/GoogleShape717hffdb46122193b2d_5_0.png" alt="Branching arrows icon" width="42">
 
-![preencoded.png](GoogleShape723hffdb46122193b2d_5_0.jpg)
+<img src="images/GoogleShape723hffdb46122193b2d_5_0.png" alt="Hierarchy icon" width="42">
 
-![preencoded.png](GoogleShape729hffdb46122193b2d_5_0.jpg)
+<img src="images/GoogleShape729hffdb46122193b2d_5_0.png" alt="Filter icon" width="42">
 
-![preencoded.png](GoogleShape735hffdb46122193b2d_5_0.jpg)
+<img src="images/GoogleShape735hffdb46122193b2d_5_0.png" alt="Connected blocks icon" width="42">
+
 Hybrid RAG
 GraphRAG
 Corrective RAG
@@ -649,11 +688,12 @@ RAG lets the AI read. But what if the advisor also needs to check, calculate or 
 # From RAG to Tool Calling
 An analogy to connect the two ideas.
 
-![preencoded.png](GoogleShape756p32.jpg)
+<img src="images/GoogleShape756p32.png" alt="Brain icon" width="77">
 
-![preencoded.png](GoogleShape760p32.jpg)
+<img src="images/GoogleShape760p32.png" alt="Open book icon" width="77">
 
-![preencoded.png](GoogleShape764p32.jpg)
+<img src="images/GoogleShape764p32.png" alt="Wrench icon" width="77">
+
 LLM = the brain
 RAG = the book
 Tool calling = the hands
@@ -669,9 +709,10 @@ Analogy built on Xi et al. (2023): an LLM agent has a brain, perception and acti
 An LLM agent can call external tools to get information it does not have.
 LLM agents can call external tools by generating an API call (Schick et al., 2023). Tools give the agent information it does not already have, such as real-time data or outside systems (Albada, 2025).
 
-![/home/claude/build/assets/tool_examples.png](GoogleShape779h579bf809fa0174ed_0_0.jpg)
+<img src="images/GoogleShape779h579bf809fa0174ed_0_0.png" alt="Examples of external tools: calculator, databases, search engines, APIs" width="421">
 
-![/home/claude/build/assets/tool_flow.png](GoogleShape778h579bf809fa0174ed_0_0.jpg)
+<img src="images/GoogleShape778h579bf809fa0174ed_0_0.png" alt="Diagram: how a tool-using LLM agent works" width="706">
+
 ‹#›
 Schick et al. (2023), Toolformer. NeurIPS 36. Albada (2025), Building Applications with AI Agents. O'Reilly Media.
 
@@ -683,24 +724,28 @@ First, how does a tool-using LLM agent work? Schick and colleagues showed that l
 In the experiment, the tool result was replaced with a wrong value on purpose.
 Question
 
-![preencoded.png](GoogleShape789p35.jpg)
+<img src="images/GoogleShape789p35.png" alt="Speech bubble icon" width="42">
+
 WHAT HAPPENED?
 Which country is Shanghai Normal University in?
 The tool was called and its result received, but the agent ignored it.
 Call tool
 
-![preencoded.png](GoogleShape793p35.jpg)
+<img src="images/GoogleShape793p35.png" alt="Wrench icon" width="42">
+
 lookup("Shanghai Normal University", "country")
 WHY IT MATTERS
 Here the model was right and the tool was wrong. In real use the tool is often right, and a human who sees only “China” cannot tell which source won.
 Tool result
 
-![preencoded.png](GoogleShape797p35.jpg)
+<img src="images/GoogleShape797p35.png" alt="Database icon" width="42">
+
 Lesotho
 ← replaced with a wrong value
 Model's final answer
 
-![preencoded.png](GoogleShape802p35.jpg)
+<img src="images/GoogleShape802p35.png" alt="Robot icon" width="42">
+
 China
 ← does not match the tool result
 ‹#›
@@ -722,7 +767,8 @@ A simple linear classifier (e.g. logistic regression) that predicts a label from
 Layer 31
 “Will it ignore the tool?”
 
-![/home/claude/build/tex/probe.png](GoogleShape837p38.jpg)
+<img src="images/GoogleShape837p38.png" alt="P(label given h) = sigma(w^T h + b)" width="306">
+
 ⋮
 Layer 1
 The LLM is not changed. The probe only reads a copy of h.
@@ -734,7 +780,8 @@ Linear probe as used by Marks & Tegmark (2024). Model: Qwen2.5-3B Instruct, 36 l
 # Probe Results Across Layers
 How well can factual knowledge be read from the model's hidden states?
 
-![/home/claude/build/assets/probe_auroc.png](GoogleShape850p41.jpg)
+<img src="images/GoogleShape850p41.png" alt="Line chart of probe AUROC across layers" width="710">
+
 Factual knowledge is easier to read in later layers.
 0.72 → 0.86
 AUROC from layer 0 to layer 29 (blue line). 0.5 = random guess, 1.0 = perfect.
@@ -748,7 +795,8 @@ Experiment: Qwen2.5-3B, factual knowledge (linear probe).
 If a direction in h means “follow the tool”, can we push the model along it?
 WITHOUT STEERING
 
-![/home/claude/build/tex/steer.png](GoogleShape865p42.jpg)
+<img src="images/GoogleShape865p42.png" alt="h_new = h + alpha v" width="353">
+
 Tool: Lesotho
 Layer 31: h
 “China”
@@ -770,7 +818,8 @@ Activation steering in general: Rimsky et al. (2024), Steering Llama 2 via Contr
 # Steering Results
 Does pushing along the learned direction change the model's behaviour?
 
-![/home/claude/build/assets/steering.png](GoogleShape896p44.jpg)
+<img src="images/GoogleShape896p44.png" alt="Line chart of steering results" width="554">
+
 |  | UNFAITHFUL → FAITHFUL | FAITHFUL → UNFAITHFUL |
 | --- | --- | --- |
 | α | +0.60 | −0.30 |
@@ -784,11 +833,12 @@ Experiment: Qwen2.5-3B, factual knowledge (addition steering). Flip rate = share
 # What This Means for AI-Augmented Decisions
 The project's findings, mapped to the ideas of this lecture.
 
-![preencoded.png](GoogleShape908p45.jpg)
+<img src="images/GoogleShape908p45.png" alt="Inspect icon" width="53">
 
-![preencoded.png](GoogleShape912p45.jpg)
+<img src="images/GoogleShape912p45.png" alt="Warning icon" width="53">
 
-![preencoded.png](GoogleShape916p45.jpg)
+<img src="images/GoogleShape916p45.png" alt="Shield icon" width="53">
+
 Opening the black box
 Still early
 A basis for guardrails
@@ -807,13 +857,14 @@ If an AI can ignore evidence and still sound sure, who is responsible for the de
 # Responsible AI
 Four dimensions that every AI-supported decision should meet.
 
-![preencoded.png](GoogleShape936p47.jpg)
+<img src="images/GoogleShape936p47.png" alt="Scales icon" width="48">
 
-![preencoded.png](GoogleShape940p47.jpg)
+<img src="images/GoogleShape940p47.png" alt="Eye icon" width="48">
 
-![preencoded.png](GoogleShape944p47.jpg)
+<img src="images/GoogleShape944p47.png" alt="Verified badge icon" width="48">
 
-![preencoded.png](GoogleShape948p47.jpg)
+<img src="images/GoogleShape948p47.png" alt="Person icon" width="48">
+
 Fairness
 Transparency
 Accountability
@@ -830,11 +881,12 @@ Ethics is not an add-on feature, but a design principle.
 # Case Examples
 The same pattern in three domains: AI advises, a human decides, RAG supplies the documents.
 
-![preencoded.png](GoogleShape961p49.jpg)
+<img src="images/GoogleShape961p49.png" alt="Stethoscope icon" width="48">
 
-![preencoded.png](GoogleShape966p49.jpg)
+<img src="images/GoogleShape966p49.png" alt="Bank icon" width="48">
 
-![preencoded.png](GoogleShape971p49.jpg)
+<img src="images/GoogleShape971p49.png" alt="Chart icon" width="48">
+
 Clinical decision support
 Credit scoring at a bank
 Strategic planning
